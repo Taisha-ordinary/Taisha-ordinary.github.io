@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taisha-ordinary.github.io/sitemap.xml
+Sitemap: https://taisha-ordinary.github.io/fire-blog/sitemap.xml
