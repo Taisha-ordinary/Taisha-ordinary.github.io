@@ -45,10 +45,10 @@ document.getElementById('sales-link').addEventListener('click',()=>sampleMeasure
       <div class="report-body">
         <div class="metrics">
           <div class="metric"><span class="label">訪問数</span><strong class="value">90<span class="unit">件</span></strong><span class="delta">前週120件から −25%</span></div>
-          <div class="metric missing"><span class="label">問い合わせ</span><strong class="value pending">未取得</strong><span class="detail">フォーム記録は未確認</span></div>
+          <div class="metric"><span class="label">問い合わせ件数</span><strong class="value">2<span class="unit">件</span></strong><span class="delta">前週も2件</span></div>
           <div class="metric"><span class="label">成約数</span><strong class="value">0<span class="unit">件</span></strong><span class="confirmed">✓ 台帳で確認済み</span></div>
         </div>
-        <div class="action"><span class="step">次の一手</span><div><strong>フォームの受付記録と通知先を確認する</strong><p>訪問は減った。でも、問い合わせが減ったかはまだ分からない。</p></div></div>
+        <div class="action"><span class="step">次の一手</span><div><strong>問い合わせ2件への返信状況を確認する</strong><p>訪問は減ったが、問い合わせは前週と同じ2件。今週の成約は0件だった。</p></div></div>
       </div>
     </figure>
   </div>
@@ -60,7 +60,7 @@ document.getElementById('sales-link').addEventListener('click',()=>sampleMeasure
     <p class="eyebrow">実際のExcelに入っているもの</p><h2 id="inside-heading">同じ順番で、毎週確認できる。</h2>
     <div class="workflow"><div><span>01</span><h3>週次入力</h3><p>毎週1行。取得できなかった数字は、0ではなく空欄に。</p></div><div><span>02</span><h3>今週のレポート</h3><p>今週・先週・直近4週の平均を、指標ごとに見比べる。</p></div><div><span>03</span><h3>取得に失敗したとき</h3><p>集計期間や取得元を確かめてから、数字を判断する。</p></div></div>
     <figure class="sheet">
-      <figcaption>実ファイルの「今週のレポート」から抜粋 <span>架空のサンプルをWeb用に再構成</span></figcaption>
+      <figcaption>実ファイルの「今週のレポート」から抜粋 <span>上の見本とは別の架空データ</span></figcaption>
       <table><thead><tr><th scope="col">指標</th><th scope="col">今週</th><th scope="col">先週</th><th scope="col">先週比</th></tr></thead><tbody><tr><th scope="row">訪問数</th><td>690</td><td>650</td><td>+6.2%</td></tr><tr><th scope="row">問い合わせ数</th><td>4</td><td>9</td><td>−55.6%</td></tr><tr><th scope="row">成約数</th><td>1</td><td>3</td><td>−66.7%</td></tr></tbody></table>
     </figure>
   </section>
